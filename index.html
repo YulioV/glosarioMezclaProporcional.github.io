@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Glosario interactivo de términos clave de mercadeo y publicidad 2025 con definiciones, ejemplos y recursos.">
+  <title>Glosario de Mercadeo y Publicidad 2025</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a2e0e6e6c3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1 class="fade-in">📚 Glosario de Mercadeo y Publicidad 2025</h1>
+      <button id="toggleTheme" title="Cambiar tema">🌙</button>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#marketing">Mercadeo</a></li>
+        <li><a href="#publicidad">Publicidad</a></li>
+        <li><a href="#buscar">Buscar</a></li>
+        <li><a href="#acerca">Acerca</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section id="termino-dia" class="highlight-section">
+      <h2>📌 Término del día</h2>
+      <div id="random-term" class="term-day"></div>
+    </section>
+
+    <section id="buscar">
+      <h2>🔍 Buscar términos</h2>
+      <input type="text" id="searchInput" placeholder="Escribe para filtrar...">
+    </section>
+
+    <section id="marketing">
+      <h2>Términos de Mercadeo (<span id="countMarketing">0</span>)</h2>
+      <div class="cards-container" id="marketing-terms"></div>
+    </section>
+
+    <section id="publicidad">
+      <h2>Términos de Publicidad (<span id="countPublicidad">0</span>)</h2>
+      <div class="cards-container" id="publicidad-terms"></div>
+    </section>
+
+    <section id="acerca">
+      <h2>Acerca del sitio</h2>
+      <p>
+        Este glosario interactivo ofrece definiciones claras, ejemplos prácticos y recursos adicionales sobre los términos más importantes del mercadeo y la publicidad.  
+        Ideal para estudiantes, profesionales y entusiastas del marketing digital.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Glosario de Mercadeo y Publicidad | Diseñado para fines educativos.</p>
+    <p>Fuentes: 
+      <a href="https://www.coursera.org" target="_blank">Coursera</a>, 
+      <a href="https://www.aprendamosmarketing.com" target="_blank">Aprendamos Marketing</a>, 
+      <a href="https://clutch.co" target="_blank">Clutch.co</a>, 
+      <a href="https://promo.com" target="_blank">Promo.com</a>
+    </p>
+    <div class="social">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
